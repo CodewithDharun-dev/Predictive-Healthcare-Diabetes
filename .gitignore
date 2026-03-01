@@ -1,1 +1,3 @@
 models/best_model.pkl
+data/processed/hospital.db
+data/raw/diabetic_data.csv
